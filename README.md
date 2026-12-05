@@ -1,5 +1,6 @@
 # Proba Hama - Clasificarea Celulelor Sanguine (BloodMNIST)
 **Echipa:** Pretty Little Coders
+
 Notebook final: pretty-little-coders-final.ipynb 
 
 Acest proiect implementează soluția completă a echipei noastre pentru clasificarea celor 8 tipuri de celule sanguine din setul BloodMNIST, bazată pe un ansamblu de trei arhitecturi complementare de rețele neuronale profunde (**ConvNeXt-Small**, **EfficientNetV2-M** și **Swin-Small**). Fluxul de lucru începe cu validarea integrității datelor (distribuția claselor, absența valorilor lipsă și alinierea ID-urilor) și aplică o strategie unitară de antrenare prin `StratifiedKFold` (5 fold-uri, seed 42), utilizând augmentări adaptate imaginilor microscopice (redimensionare bicubică, rotații exacte la 90°, oglindiri, rotații fine de până la 15°, variații ușoare de culoare și normalizare ImageNet), optimizatorul `AdamW`, `CosineAnnealingLR`, Label Smoothing (0.05) și precizie mixtă (AMP) pe GPU.
